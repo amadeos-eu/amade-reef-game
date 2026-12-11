@@ -1,0 +1,24 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=amadeOS Reef
+Name[de]=amadeOS Reef
+Name[fr]=amadeOS Reef
+Name[es]=amadeOS Reef
+Name[it]=amadeOS Reef
+GenericName=Arcade Shooting Game
+GenericName[de]=Arcade-Schießspiel
+GenericName[fr]=Jeu de tir d'arcade
+GenericName[es]=Juego de disparos arcade
+GenericName[it]=Sparatutto arcade
+Comment=Shoot the sea serpent segment by segment before it reaches your sub
+Comment[de]=Die Seeschlange Glied für Glied abschießen, bevor sie Ihr Boot erreicht
+Comment[fr]=Abattez le serpent de mer anneau par anneau avant qu'il n'atteigne votre sous-marin
+Comment[es]=Derribe la serpiente marina segmento a segmento antes de que llegue a su submarino
+Comment[it]=Abbatti il serpente marino segmento per segmento prima che raggiunga il tuo sottomarino
+Icon=amade-reef-game
+Exec=/usr/bin/amade-reef-game
+Terminal=false
+Categories=Game;ArcadeGame;
+Keywords=reef;serpent;shooter;arcade;underwater;game;
+StartupNotify=true
